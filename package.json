@@ -1,12 +1,12 @@
 {
   "name": "gitflow",
   "version": "1.0.0",
-  "description": "��#\u0000 \u0000g\u0000i\u0000t\u0000f\u0000l\u0000o\u0000w\u0000 \u0000 \u0000",
+  "description": "\ufffd\ufffd#\u0000 \u0000g\u0000i\u0000t\u0000f\u0000l\u0000o\u0000w\u0000 \u0000 \u0000",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon server/server.js",
-    "build": "npm install && npm install --prefix client npm run build --prefix client",
-    "start": "node server/server.js"
+    "dev": "node init && nodemon server/server.js",
+    "build": "node init && npm install && npm install --prefix client npm run build --prefix client",
+    "start": "node init && node server/server.js"
   },
   "type": "module",
   "author": "",
